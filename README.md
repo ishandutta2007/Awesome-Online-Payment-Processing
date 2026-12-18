@@ -75,7 +75,7 @@ The **global online payment processing market** was valued at **~$89.5 billion i
 
 ## Open-Source GitHub Projects 🌟
 
-| Project | Stars | Description | Best For |
+| Project | GitHub_Stars | Description | Best For |
 |---------|-------|-------------|----------|
 | **[Hyperswitch](https://github.com/juspay/hyperswitch)** [![GitHub Repo stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social)](https://github.com/juspay/hyperswitch/stargazers) | ![Stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=flat&color=yellow) | Rust-based open-source **payments platform** from Juspay—LFX Insights score 94/100 "Excellent". Two offerings: **Payments Suite** (end-to-end orchestration with checkout, dynamic routing, retries, redundancy) and **Payment Modules** (intelligent routing, vault, reconciliation, cost observability, smart retries). Horizontally scalable, works with external or in-house vault. | Teams wanting enterprise-grade payment orchestration without vendor lock-in |
 | **[BTCPay Server](https://github.com/btcpayserver/btcpayserver)** [![GitHub Repo stars](https://img.shields.io/github/stars/btcpayserver/btcpayserver?style=social)](https://github.com/btcpayserver/btcpayserver/stargazers) | ![Stars](https://img.shields.io/github/stars/btcpayserver/btcpayserver?style=flat&color=yellow) | Self-hosted, open-source **Bitcoin and Lightning payment gateway** with **zero fees**, no middlemen, no KYC. Direct P2P payments to your wallet, self-custodial, Lightning integrated, CSV exports, advanced invoice management, refunds, versatile plugin system for altcoins. **WooCommerce plugin** bridges to e-commerce stores. | Merchants wanting self-sovereign crypto payments without processor fees |
